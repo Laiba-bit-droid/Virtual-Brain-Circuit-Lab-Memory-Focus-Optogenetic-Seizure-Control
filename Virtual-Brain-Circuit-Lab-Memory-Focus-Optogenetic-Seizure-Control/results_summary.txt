@@ -1,0 +1,16 @@
+MODULE 1 (ring attractor)
+Noise drift, error SD (deg) at sigma 0.0:0.0, 0.3:8.0, 0.6:10.2, 1.0:24.1
+Mean memory error (deg) vs distractor strength, 60 deg away: 0:5, 0.25:42, 0.5:53, 0.75:57, 1.0:58, 1.5:60, 2.0:60, 4.0:61
+Mean memory error (deg) vs distractor strength, 150 deg away: 0:5, 0.25:4, 0.5:5, 0.75:6, 1.0:9, 1.5:29, 2.0:78, 4.0:150
+MODULE 2 (Go/NoGo)
+dopamine -0.4: first-block RT nans, last-block RT nans, omissions first 1.00, last 1.00
+dopamine -0.3: first-block RT nans, last-block RT nans, omissions first 1.00, last 1.00
+dopamine -0.2: first-block RT 0.548s, last-block RT 0.356s, omissions first 0.89, last 0.23
+dopamine +0.0: first-block RT 0.282s, last-block RT 0.244s, omissions first 0.00, last 0.00
+dopamine +0.2: first-block RT 0.235s, last-block RT 0.210s, omissions first 0.00, last 0.00
+MODULE 3 (E/I network)
+Normal inhibition: mean E rate 5.5 Hz, population-rate CV 0.53
+Reduced inhibition (x0.4): seizure-like: mean E rate 15.6 Hz, population-rate CV 2.48
+Reduced inhibition + light on inhibitory cells (1-2 s): mean E rate 10.1 Hz, population-rate CV 2.95
+Dose-response (light mV: E rate Hz / CV): 0: 16.3/2.37, 0.5: 11.9/1.59, 1: 7.9/1.08, 1.5: 3.9/0.71, 2: 1.6/0.67, 4: 0.1/1.40, 8: 0.0/3.58
+Normal network in same window: 5.6 Hz / CV 0.46
