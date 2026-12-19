@@ -1,8 +1,8 @@
 # Virtual Brain Circuit Lab: Memory, Decision Speed & Optogenetic Seizure Control
 
-Small, self-contained computational-neuroscience simulations in Python (Brian2, NumPy). All results are **model outputs, not measurements**.
+Small, self-contained computational-neuroscience simulations in Python (Brian2, NumPy)..
 
-> Code developed with AI assistance (Claude); I ran, modified and analysed all simulations.
+
 
 ## What is in this repository
 | Folder / file | Content |
